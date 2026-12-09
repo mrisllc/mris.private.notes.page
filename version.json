@@ -1,7 +1,7 @@
 {
   "versionCode": 2,
   "versionName": "1.0.1",
-  "apkUrl": "https://github.com/mrisllc/mris.private.notes.page/releases/download/v1.0.0/app.apk",
-  "changelog": "notes apps Download New features",
+  "apkUrl": "https://github.com/mrisllc/mris.private.notes.page/releases/download/v1.0.1/app.apk",
+  "changelog":"Fixed UI/UX text issues in the app",
   "forceUpdate": false
 }
