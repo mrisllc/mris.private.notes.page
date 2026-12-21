@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+
+<title>Private Notes - User Guide</title>
+
+<style>
+:root {
+    --bg: #f4f6fb;
+    --card: #ffffff;
+    --text: #202b3c;
+    --muted: #68758a;
+    --primary: #6258e8;
+    --border: #e5e9f2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, "Noto Sans Bengali", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+}
+
+header {
+    background: linear-gradient(135deg,#101827,#303c64);
+    color: white;
+    padding: 38px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header p {
+    color: #d5dcf0;
+    margin-bottom: 0;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 22px;
+    margin: 16px 0;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    box-shadow: 0 3px 12px rgba(0,0,0,.035);
+}
+
+h2 {
+    font-size: 20px;
+    color: var(--primary);
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 16px;
+}
+
+p, li {
+    font-size: 14px;
+}
+
+ul, ol {
+    padding-left: 22px;
+}
+
+.tip {
+    background: #eef0ff;
+    border-left: 4px solid var(--primary);
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.warning {
+    background: #fff4e5;
+    border-left: 4px solid #f59e0b;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+nav a {
+    text-decoration: none;
+    background: white;
+    color: var(--primary);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 13px;
+}
+
+details {
+    border-bottom: 1px solid var(--border);
+    padding: 12px 0;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    padding: 25px;
+    font-size: 13px;
+}
+
+button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+@media (max-width: 500px) {
+    header h1 { font-size: 23px; }
+    .container { padding: 12px; }
+    .card { padding: 17px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🔐 Private Notes</h1>
+    <p>ব্যবহারকারী নির্দেশিকা (User Guide)</p>
+    <p>আপনার ব্যক্তিগত নোট, আপনার নিয়ন্ত্রণে</p>
+</header>
+
+<div class="container">
+
+<nav>
+    <a href="#intro">পরিচিতি</a>
+    <a href="#create">নোট তৈরি</a>
+    <a href="#manage">নোট পরিচালনা</a>
+    <a href="#security">নিরাপত্তা</a>
+    <a href="#backup">Backup</a>
+    <a href="#faq">FAQ</a>
+</nav>
+
+<section class="card" id="intro">
+    <h2>১. অ্যাপ পরিচিতি</h2>
+
+    <p>
+    Private Notes একটি ব্যক্তিগত নোট সংরক্ষণের অ্যাপ।
+    এখানে আপনি গুরুত্বপূর্ণ তথ্য, ব্যক্তিগত লেখা,
+    আইডিয়া, দৈনন্দিন কাজ এবং স্মরণীয় এবং অন্যান্য বিষয় সংরক্ষণ
+    করতে পারবেন।
+    </p>
+
+    <ul>
+        <li>ব্যক্তিগত নোট তৈরি ও সংরক্ষণ।</li>
+        <li>নোট সম্পাদনা ও মুছে ফেলা।</li>
+        <li>নোট খুঁজে বের করার সুবিধা।</li>
+        <li>ব্যক্তিগত তথ্য সুরক্ষার সুবিধা।</li>
+        <li>সমর্থিত হলে Backup ও Restore।</li>
+    </ul>
+</section>
+
+<section class="card" id="create">
+    <h2>২. নতুন নোট তৈরি</h2>
+
+    <ol>
+        <li>অ্যাপ ওপেন করুন।</li>
+        <li>New Note অথবা (+) বাটনে চাপ দিন।</li>
+        <li>নোটের Title লিখুন।</li>
+        <li>নোটের বিস্তারিত Content লিখুন।</li>
+        <li>Save বাটনে চাপ দিন।</li>
+    </ol>
+
+    <div class="tip">
+        💡 পরামর্শ: প্রতিটি নোটের জন্য অর্থবহ
+        Title ব্যবহার করুন। এতে পরে নোট খুঁজে
+        পাওয়া সহজ হবে।
+    </div>
+</section>
+
+<section class="card" id="manage">
+    <h2>৩. নোট পরিচালনা</h2>
+
+    <h3>নোট সম্পাদনা (Edit)</h3>
+    <p>
+    যে নোটটি পরিবর্তন করতে চান সেটি ওপেন করুন।
+    Edit অপশন ব্যবহার করে প্রয়োজনীয় পরিবর্তন
+    করে Save করুন।
+    </p>
+
+    <h3>নোট মুছে ফেলা (Delete)</h3>
+    <p>
+    নোট নির্বাচন করে Delete অপশনে চাপ দিন।
+    নিশ্চিতকরণ চাইলে আপনার সিদ্ধান্ত নিশ্চিত করুন।
+    </p>
+
+    <h3>নোট খোঁজা (Search)</h3>
+    <p>
+    Search বক্সে নোটের Title অথবা Content-এর
+    কোনো শব্দ লিখে প্রয়োজনীয় নোট খুঁজুন।
+    </p>
+
+    <div class="warning">
+        ⚠️ Delete করার আগে নিশ্চিত হয়ে নিন।
+        Backup না থাকলে মুছে ফেলা নোট পুনরুদ্ধার
+        করা সম্ভব নাও হতে পারে।
+    </div>
+</section>
+
+<section class="card" id="security">
+    <h2>৪. Privacy & Security</h2>
+
+    <ul>
+        <li>শক্তিশালী PIN অথবা Password ব্যবহার করুন।</li>
+        <li>আপনার PIN অন্য কারও সঙ্গে শেয়ার করবেন না।</li>
+        <li>অন্যকে ফোন ব্যবহারের সুযোগ দিলে অ্যাপ Lock করুন।</li>
+        <li>বিশ্বস্ত ডিভাইসে Backup সংরক্ষণ করুন।</li>
+        <li>অ্যাপের Privacy Policy পড়ুন।</li>
+    </ul>
+
+    <div class="tip">
+        🔒 মনে রাখবেন: PIN Lock থাকলেই ডেটা
+        Encrypted হয়েছে এমন নয়। প্রকৃত নিরাপত্তার
+        জন্য Encryption প্রয়োজন।
+    </div>
+</section>
+
+<section class="card" id="backup">
+    <h2>৫. Backup & Restore</h2>
+
+    <h3>Backup</h3>
+    <ol>
+        <li>Settings ওপেন করুন।</li>
+        <li>Backup অপশন নির্বাচন করুন।</li>
+        <li>Backup তৈরি করুন।</li>
+        <li>নিরাপদ স্থানে Backup ফাইল সংরক্ষণ করুন।</li>
+    </ol>
+
+    <h3>Restore</h3>
+    <ol>
+        <li>Restore অপশন নির্বাচন করুন।</li>
+        <li>আগের Backup ফাইল নির্বাচন করুন।</li>
+        <li>Restore নিশ্চিত করুন।</li>
+    </ol>
+
+    <p>
+    নোট: Backup ও Restore সুবিধা অ্যাপের
+    বাস্তবায়নের ওপর নির্ভরশীল।
+    </p>
+</section>
+
+<section class="card" id="faq">
+    <h2>৬. সাধারণ প্রশ্ন (FAQ)</h2>
+
+    <details>
+        <summary>আমার নোট কোথায় সংরক্ষিত হয়?</summary>
+        <p>
+        অ্যাপের বাস্তবায়ন অনুযায়ী নোট Local Database,
+        Encrypted Storage অথবা -এ সংরক্ষিত হতে পারে।
+        </p>
+    </details>
+
+    <details>
+        <summary>অ্যাপ আনইনস্টল করলে নোট থাকবে?</summary>
+        <p>
+        Local App Data মুছে যেতে পারে।
+        তাই আগে Backup তৈরি করুন।
+        </p>
+    </details>
+
+    <details>
+        <summary>PIN ভুলে গেলে কী করব?</summary>
+        <p>
+        অ্যাপের নির্ধারিত PIN Recovery পদ্ধতি অনুসরণ করুন।
+        কোনো Recovery ব্যবস্থা না থাকলে ডেটা হারানোর
+        ঝুঁকি থাকতে পারে।
+        </p>
+    </details>
+
+    <details>
+        <summary>আমি কি Offline-এ নোট ব্যবহার করতে পারব?</summary>
+        <p>
+        যদি অ্যাপ Local Storage ব্যবহার করে এবং
+        Offline Support বাস্তবায়িত থাকে, তাহলে
+        ইন্টারনেট ছাড়াই নোট ব্যবহার করা সম্ভব।
+        </p>
+    </details>
+
+    <details>
+        <summary>মুছে ফেলা নোট ফিরিয়ে আনা যাবে?</summary>
+        <p>
+        Trash অথবা Backup সুবিধা থাকলে পুনরুদ্ধার
+        করা সম্ভব হতে পারে।
+        </p>
+    </details>
+
+</section>
+
+<section class="card">
+    <h2>৭. গুরুত্বপূর্ণ নিরাপত্তা পরামর্শ</h2>
+
+    <ul>
+        <li>নিয়মিত Backup রাখুন।</li>
+        <li>অপরিচিত ব্যক্তির সঙ্গে Backup শেয়ার করবেন না।</li>
+        <li>অ্যাপ আপডেট রাখুন।</li>
+        <li>সংবেদনশীল তথ্যের জন্য Encryption ব্যবহার করুন।</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2026 Private Notes </p>
+    <p>All Rights Reserved.</p>
+    <p>আপনার গোপনীয়তা, আপনার অধিকার।</p>
+</footer>
+
+</div>
+
+</body>
+</html>
